@@ -36,8 +36,9 @@ Composable Pools  
 | cBTC/WBTC Composable Pool | CBTC-WBTC | cBTC/WBTC | 50/50 | 0.01% |   | TRUE | NA | 0 | 300 | FALSE |
 
 Linear Pools
-| -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+
 | pool name | bpt token symbol | main token | wrapped token | tokens | weights | swap fee percentage | admin | Visible on UI | upper target | lower target |
+| -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Linear USDC | HDK-LNR-USDC | USDC | hUSDC | hUSDC / USDC | 50/50 | 0 |   | FALSE | 70 | 60 |
 | Linear USDT | HDK-LNR-USDT | USDT | hUSDT | hUSDT / USDT | 50/50 | 0 |   | FALSE | 70 | 60 |
 | Linear CKB | HDK-LNR-CKB | CKB | hCKB | hCKB / CKB | 50/50 | 0 |   | FALSE | 70 | 60 |
