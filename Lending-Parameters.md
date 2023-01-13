@@ -20,3 +20,15 @@ Variable Rate Parameters
 | USDC | 90% | 0% | 4% | 60% |
 | USDT | 90% | 0% | 4% | 60% |
 
+Stable Rate Parameters (future, proposed)
+
+|Asset | U | Base | Slope 1 | Slope 2 |
+| -- | -- | -- | -- | -- |
+| CKB | 45% | 3% | 10% | 300% |
+| ETH | 65% | 3% | 10% | 100%| 
+| WBTC | 65% | 3% | 10% | 60%| 
+| BNB | 45% | 3% | 10% | 300%| 
+| USDC | 90% | 4% | 2% | 60%| 
+| USDT | 90% | 3.5% | 2% | 60%| 
+
+
