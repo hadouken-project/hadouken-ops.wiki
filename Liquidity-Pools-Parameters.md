@@ -14,7 +14,7 @@ Boosted TriCrypto Weighted Pool | Boosted-CKB-ETH-USD | HDK-LNR-CKB / HDK-LNR-ET
 
 Composable Pools  
 | pool name | bpt token symbol | tokens | swap fee percentage | admin | Visible on UI | rate provider | price rate cache duration | amplification coefficient | exempt from yield protocol fee flags |
-| -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Hadouken Boosted USD | HDK-Boosted-USD | HDK-LNR-USDC / HDK-LNR-USDT | 0.01% |   | TRUE | NA | 0 | 300 | FALSE |
 | Hadouken Boosted USD / BUSD\|BSC Stable Pool | HDK-Boosted-USD-BUSD-BSC | HDK-b-2pool / BUSD\|BSC | 0.01% |   | TRUE | HDK-b-2pool | 0 | 300 | FALSE |
 | Hadouken Boosted USD / BUSD Stable Pool | HDK-Boosted-USD-BUSD | HDK-b-2pool / BUSD\|ETH | 0.01% |   | TRUE | HDK-b-2pool | 0 | 300 | FALSE |
@@ -29,7 +29,7 @@ Composable Pools  
 Linear Pools
 
 | pool name | bpt token symbol | main token | wrapped token | tokens | swap fee percentage | admin | Visible on UI | upper target | lower target |
-| -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Linear USDC | HDK-LNR-USDC | USDC | hUSDC | hUSDC / USDC | 0 |   | FALSE | 70 | 60 |
 | Linear USDT | HDK-LNR-USDT | USDT | hUSDT | hUSDT / USDT | 0 |   | FALSE | 70 | 60 |
 | Linear CKB | HDK-LNR-CKB | CKB | hCKB | hCKB / CKB | 0 |   | FALSE | 70 | 60 |
