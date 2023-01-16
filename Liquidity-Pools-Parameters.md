@@ -13,27 +13,27 @@ Boosted TriCrypto Weighted Pool | Boosted-CKB-ETH-USD | HDK-LNR-CKB / HDK-LNR-ET
 
 
 Composable Pools  
-| pool name | bpt token symbol | tokens | weights | swap fee percentage | admin | Visible on UI | rate provider | price rate cache duration | amplification coefficient | exempt from yield protocol fee flags |
+| pool name | bpt token symbol | tokens | swap fee percentage | admin | Visible on UI | rate provider | price rate cache duration | amplification coefficient | exempt from yield protocol fee flags |
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Hadouken Boosted USD | HDK-Boosted-USD | HDK-LNR-USDC / HDK-LNR-USDT | 50/50 | 0.01% |   | TRUE | NA | 0 | 300 | FALSE |
-| Hadouken Boosted USD / BUSD\|BSC Stable Pool | HDK-Boosted-USD-BUSD-BSC | HDK-b-2pool / BUSD\|BSC | 50/50 | 0.01% |   | TRUE | HDK-b-2pool | 0 | 300 | FALSE |
-| Hadouken Boosted USD / BUSD Stable Pool | HDK-Boosted-USD-BUSD | HDK-b-2pool / BUSD\|ETH | 50/50 | 0.01% |   | TRUE | HDK-b-2pool | 0 | 300 | FALSE |
-| Hadouken Boosted USD / USDC\|BSC Stable Pool | HDK-Boosted-USD-USDC-BSC | HDK-b-2pool / USDC\|BSC | 50/50 | 0.01% |   | TRUE | HDK-b-2pool | 0 | 300 | FALSE |
-| Hadouken Boosted USD / USDT\|BSC Stable Pool | HDK-Boosted-USD-USDT-BSC | HDK-b-2pool / USDT\|BSC | 50/50 | 0.01% |   | TRUE | HDK-b-2pool | 0 | 300 | FALSE |
-| Hadouken Boosted USD / Celer USDC Stable Pool | HDK-Boosted-USD-CUSDC | HDK-b-2pool / cUSDC | 50/50 | 0.01% |   | TRUE | HDK-b-2pool | 0 | 300 | FALSE |
-| Hadouken Boosted USD / Celer USDT Stable Pool | HDK-Boosted-USD-CUSDT | HDK-b-2pool / cUSDT | 50/50 | 0.01% |   | TRUE | HDK-b-2pool | 0 | 300 | FALSE |
-| Hadouken Boosted USD / Celer BUSD Stable Pool | HDK-Boosted-USD-CBUSD | HDK-b-2pool / cBUSD | 50/50 | 0.01% |   | TRUE | HDK-b-2pool | 0 | 300 | FALSE |
-| cETH/ETH Composable Pool | CETH-ETH | cETH/ETH | 50/50 | 0.01% |   | TRUE | NA | 0 | 300 | FALSE |
-| cBTC/WBTC Composable Pool | CBTC-WBTC | cBTC/WBTC | 50/50 | 0.01% |   | TRUE | NA | 0 | 300 | FALSE |
+| Hadouken Boosted USD | HDK-Boosted-USD | HDK-LNR-USDC / HDK-LNR-USDT | 0.01% |   | TRUE | NA | 0 | 300 | FALSE |
+| Hadouken Boosted USD / BUSD\|BSC Stable Pool | HDK-Boosted-USD-BUSD-BSC | HDK-b-2pool / BUSD\|BSC | 0.01% |   | TRUE | HDK-b-2pool | 0 | 300 | FALSE |
+| Hadouken Boosted USD / BUSD Stable Pool | HDK-Boosted-USD-BUSD | HDK-b-2pool / BUSD\|ETH | 0.01% |   | TRUE | HDK-b-2pool | 0 | 300 | FALSE |
+| Hadouken Boosted USD / USDC\|BSC Stable Pool | HDK-Boosted-USD-USDC-BSC | HDK-b-2pool / USDC\|BSC | 0.01% |   | TRUE | HDK-b-2pool | 0 | 300 | FALSE |
+| Hadouken Boosted USD / USDT\|BSC Stable Pool | HDK-Boosted-USD-USDT-BSC | HDK-b-2pool / USDT\|BSC | 0.01% |   | TRUE | HDK-b-2pool | 0 | 300 | FALSE |
+| Hadouken Boosted USD / Celer USDC Stable Pool | HDK-Boosted-USD-CUSDC | HDK-b-2pool / cUSDC | 0.01% |   | TRUE | HDK-b-2pool | 0 | 300 | FALSE |
+| Hadouken Boosted USD / Celer USDT Stable Pool | HDK-Boosted-USD-CUSDT | HDK-b-2pool / cUSDT | 0.01% |   | TRUE | HDK-b-2pool | 0 | 300 | FALSE |
+| Hadouken Boosted USD / Celer BUSD Stable Pool | HDK-Boosted-USD-CBUSD | HDK-b-2pool / cBUSD | 0.01% |   | TRUE | HDK-b-2pool | 0 | 300 | FALSE |
+| cETH/ETH Composable Pool | CETH-ETH | cETH/ETH | 0.01% |   | TRUE | NA | 0 | 300 | FALSE |
+| cBTC/WBTC Composable Pool | CBTC-WBTC | cBTC/WBTC | 0.01% |   | TRUE | NA | 0 | 300 | FALSE |
 
 Linear Pools
 
-| pool name | bpt token symbol | main token | wrapped token | tokens | weights | swap fee percentage | admin | Visible on UI | upper target | lower target |
+| pool name | bpt token symbol | main token | wrapped token | tokens | swap fee percentage | admin | Visible on UI | upper target | lower target |
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Linear USDC | HDK-LNR-USDC | USDC | hUSDC | hUSDC / USDC | 50/50 | 0 |   | FALSE | 70 | 60 |
-| Linear USDT | HDK-LNR-USDT | USDT | hUSDT | hUSDT / USDT | 50/50 | 0 |   | FALSE | 70 | 60 |
-| Linear CKB | HDK-LNR-CKB | CKB | hCKB | hCKB / CKB | 50/50 | 0 |   | FALSE | 70 | 60 |
-| Linear ETH | HDK-LNR-ETH | ETH | hETH | hETH / ETH | 50/50 | 0 |   | FALSE | 70 | 60 |
+| Linear USDC | HDK-LNR-USDC | USDC | hUSDC | hUSDC / USDC | 0 |   | FALSE | 70 | 60 |
+| Linear USDT | HDK-LNR-USDT | USDT | hUSDT | hUSDT / USDT | 0 |   | FALSE | 70 | 60 |
+| Linear CKB | HDK-LNR-CKB | CKB | hCKB | hCKB / CKB | 0 |   | FALSE | 70 | 60 |
+| Linear ETH | HDK-LNR-ETH | ETH | hETH | hETH / ETH | 0 |   | FALSE | 70 | 60 |
 
 ### Lending Pool Admin
 
