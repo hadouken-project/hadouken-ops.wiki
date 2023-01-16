@@ -8,4 +8,4 @@ Welcome to the hadouken-ops wiki!
 
 [Pool Deployment Addresses](https://github.com/tvl-labs/hadouken-ops/wiki/Pool-Deployment-Addresses)
 
-[Supported Tokens](https://github.com/tvl-labs/hadouken-ops/wiki/Supported-Tokens)
+[Supported Tokens (Mainnet)](https://github.com/tvl-labs/hadouken-ops/wiki/Supported-Tokens)
