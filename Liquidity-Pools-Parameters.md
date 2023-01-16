@@ -34,3 +34,28 @@ Linear Pools
 | Linear USDT | HDK-LNR-USDT | USDT | hUSDT | hUSDT / USDT | 50/50 | 0 |   | FALSE | 70 | 60 |
 | Linear CKB | HDK-LNR-CKB | CKB | hCKB | hCKB / CKB | 50/50 | 0 |   | FALSE | 70 | 60 |
 | Linear ETH | HDK-LNR-ETH | ETH | hETH | hETH / ETH | 50/50 | 0 |   | FALSE | 70 | 60 |
+
+### Lending Pool Admin
+
+Lending Pool Admin currently is: 0x7b761E6f5C129544a6663Bcb8741940604A65AF3
+
+Lending Pool Admin address is provided by Lending Pool Addresses Provider smart contract which can be found [here](https://gw-mainnet-explorer.nervosdao.community/address/0x7Cf4311f11b3cA5EFd53A85df03A442Da9A9A57d/read-contract).
+
+![image](https://user-images.githubusercontent.com/4950658/212688508-628553d2-4f16-4d21-8fb3-aa810d6c5bb9.png)
+
+All Lending Pools when they are created receive the address of Lending Pool Addresses Provider in their "initialize" functions:
+``` Solidity
+  /**
+   * @dev Function is invoked by the proxy contract when the LendingPool contract is added to the
+   * LendingPoolAddressesProvider of the market.
+   * - Caching the address of the LendingPoolAddressesProvider in order to reduce gas consumption
+   *   on subsequent operations
+   * @param provider The address of the LendingPoolAddressesProvider
+   **/
+  function initialize(ILendingPoolAddressesProvider provider) public initializer {
+    _addressesProvider = provider;
+    _maxStableRateBorrowSizePercent = 2500;
+    _flashLoanPremiumTotal = 9;
+    _maxNumberOfReserves = 128;
+  }
+```
