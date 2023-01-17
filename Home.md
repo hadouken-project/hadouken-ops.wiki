@@ -11,3 +11,5 @@ Welcome to the hadouken-ops wiki!
 [Supported Tokens (Mainnet)](https://github.com/tvl-labs/hadouken-ops/wiki/Supported-Tokens-(Mainnet))
 
 [Parameter Change Log](https://github.com/tvl-labs/hadouken-ops/wiki/Parameter-Change-Log)
+
+[Gnosis Safe Multi-Sig Info](https://github.com/tvl-labs/hadouken-ops/wiki/Gnosis-Safe-Multi-Sig-Info)
