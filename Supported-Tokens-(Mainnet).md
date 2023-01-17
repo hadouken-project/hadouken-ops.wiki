@@ -10,3 +10,5 @@
 | USDT (via Force Bridge from BSC) | USDT\|bsc | 0xDFF2faCdFe47C1D5b51f18231f900949F1d5988f |
 | BUSD (via Force Bridge from BSC) | BUSD\|bsc | 0xD07920d57F400D89d62535D50eb9D1200ed7821B |
 | BNB (via Force Bridge from BSC) | BNB | 0xBAdb9b25150Ee75bb794198658A4D0448e43E528 |
+
+For testnet token addresses, etc. [please visit Godwoken's docs](https://docs.godwoken.io/tokens).
