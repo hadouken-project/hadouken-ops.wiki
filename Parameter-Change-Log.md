@@ -7,6 +7,7 @@
 | WBTC LT | 53% | 52% | Jan 25, 2023 | Roger | 
 | USDT LTV | 0% | 52% | Jan 25, 2023 | Roger |
 | USDT LTV | 0% | 62% | Jan 25, 2023 | Roger |
+| USDT Borrow Cap | 1 | 5,000,000 | Jan 25, 2023 | Roger |
 | USDC LTV | 58% | 56% | Jan 25, 2023 | Roger |
 | USDC LT | 68% | 66% | Jan 25, 2023 | Roger | 
 | BNB LTV | 47% | 49% | Jan 25, 2023 | Roger | 
