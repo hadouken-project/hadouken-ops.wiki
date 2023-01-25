@@ -3,9 +3,11 @@
 | Example | X | X | X | X | X|
 
 ETH Parameters as of Jan 25, 2023 : 
+
 <img width="583" alt="image" src="https://user-images.githubusercontent.com/113197006/214642277-a0d2255b-5df1-4f31-b093-4997ce8f48a7.png">
 
 USDC Parameters as of Jan 25, 2023 : 
+
 <img width="579" alt="image" src="https://user-images.githubusercontent.com/113197006/214642456-052ef3f7-ade8-4463-bca8-0a1728038d03.png">
 
 USDT Parameters as of Jan 25, 2023 : 
