@@ -1,5 +1,5 @@
 | Parameter | Changed from | Changed to | Date/Time | Changed by |
-| -- | -- | -- | -- | -- | -- |
+| -- | -- | -- | -- | -- | 
 | ETH LTV | 38% | 40% | Jan 25, 2023 | Roger |
 | ETH LT | 48% | 50% | Jan 25, 2023 | Roger |
 | WBTC LTV | 43% | 42% | Jan 25, 2023 | Roger |
