@@ -1,4 +1,5 @@
-Weighted Pools 
+**Weighted Pools **
+
 | pool name | bpt token symbol | tokens | weights | swap fee percentage | admin | Visible on UI | Last updated |
 | -- | -- | -- | -- | -- | -- | -- | -- |
 CKB/WBTC/ETH Weighted Pool | HDK-CKB-WBTC-ETH | WBTC/ETH/CKB | 33/33/34 | 0.30% |   | TRUE | ? |
@@ -12,7 +13,8 @@ CKB/WBTC Weighted Pool | HDK-CKB-WBTC | CKB/WBTC | 50/50 | 0.30% |   | TRUE | �
 Boosted TriCrypto Weighted Pool | Boosted-CKB-ETH-USD | HDK-LNR-CKB / HDK-LNR-ETH / HDK-Boosted-USD | 33/33/34 | 0.30% |   | TRUE | ? |
 
 
-Composable Pools  
+**Composable Pools  **
+
 | pool name | bpt token symbol | tokens | swap fee percentage | admin | Visible on UI | rate provider | price rate cache duration | amplification coefficient | exempt from yield protocol fee flags | Last updated |
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | Hadouken Boosted USD | HDK-Boosted-USD | HDK-LNR-USDC / HDK-LNR-USDT | 0.01% |   | TRUE | NA | 0 | 300 | FALSE | ? |
@@ -26,7 +28,7 @@ Composable Pools  
 | cETH/ETH Composable Pool | CETH-ETH | cETH/ETH | 0.01% |   | TRUE | NA | 0 | 300 | FALSE | ? |
 | cBTC/WBTC Composable Pool | CBTC-WBTC | cBTC/WBTC | 0.01% |   | TRUE | NA | 0 | 300 | FALSE | ? |
 
-Linear Pools
+**Linear Pools**
 
 | pool name | bpt token symbol | main token | wrapped token | tokens | swap fee percentage | admin | Visible on UI | upper target | lower target | Last updated |
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
