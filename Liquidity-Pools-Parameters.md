@@ -1,4 +1,4 @@
-**Weighted Pools **
+**Weighted Pools**
 
 | pool name | bpt token symbol | tokens | weights | swap fee percentage | admin | Visible on UI | Last updated |
 | -- | -- | -- | -- | -- | -- | -- | -- |
@@ -13,7 +13,7 @@ CKB/WBTC Weighted Pool | HDK-CKB-WBTC | CKB/WBTC | 50/50 | 0.30% |   | TRUE | �
 Boosted TriCrypto Weighted Pool | Boosted-CKB-ETH-USD | HDK-LNR-CKB / HDK-LNR-ETH / HDK-Boosted-USD | 33/33/34 | 0.30% |   | TRUE | ? |
 
 
-**Composable Pools  **
+**Composable Pools**
 
 | pool name | bpt token symbol | tokens | swap fee percentage | admin | Visible on UI | rate provider | price rate cache duration | amplification coefficient | exempt from yield protocol fee flags | Last updated |
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
