@@ -1,4 +1,4 @@
-Liquidation Parameters / [Change Log](https://github.com/tvl-labs/hadouken-ops/wiki/Parameter-Change-Log)
+**Liquidation Parameters / [Change Log](https://github.com/tvl-labs/hadouken-ops/wiki/Parameter-Change-Log)**
 
 | Asset | Supply Cap (Tokens) | Supply Cap (USD) | Borrow Cap (Tokens) | Borrow Cap (USD) | LTV | LT | LB |
 | -- | -- | -- | -- | -- | -- | -- | -- |
@@ -9,7 +9,7 @@ Liquidation Parameters / [Change Log](https://github.com/tvl-labs/hadouken-ops/w
 | WBTC | 300 | $5M | 175 | $3M | 42% | 52% | 10% |
 | BNB | 16,666 | $5M | 16,666 | $5M | 49% | 59% | 10% |
 
-Variable Rate Parameters
+**Variable Rate Parameters**
 
 | Asset | U | Base | Slope 1 | Slope 2 |
 | -- | -- | -- | -- | -- |
@@ -20,7 +20,7 @@ Variable Rate Parameters
 | USDC | 90% | 0% | 4% | 60% |
 | USDT | 90% | 0% | 4% | 60% |
 
-Stable Rate Parameters (future, proposed)
+**Stable Rate Parameters (future, proposed)**
 
 |Asset | U | Base | Slope 1 | Slope 2 |
 | -- | -- | -- | -- | -- |
