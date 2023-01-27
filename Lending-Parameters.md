@@ -9,7 +9,7 @@ Liquidation Parameters
 | WBTC | 300 | $5M | 175 | $3M | 43% | 53% | 10% |
 | BNB | 16,666 | $5M | 16,666 | $5M | 47% | 57% | 10% |
 
-[https://github.com/tvl-labs/hadouken-ops/wiki/Parameter-Change-Log](Parameter Change Log)
+[Change Log](https://github.com/tvl-labs/hadouken-ops/wiki/Parameter-Change-Log)
 
 Variable Rate Parameters
 
