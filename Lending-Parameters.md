@@ -1,13 +1,13 @@
 **Liquidation Parameters / [Change Log](https://github.com/tvl-labs/hadouken-ops/wiki/Parameter-Change-Log)**
 
-| Asset | Supply Cap (Tokens) | Supply Cap (USD) | Borrow Cap (Tokens) | Borrow Cap (USD) | LTV | LT | LB |
-| -- | -- | -- | -- | -- | -- | -- | -- |
-| CKB | 4,000,000 | $10M | 4,000,000 | $1M | 49% | 59% | 10% |
-| ETH | 4166 | $5M | 2500 | $3M | 40% | 50% | 10% |
-| USDC\|eth | 5M | $5M | 5M | $5M | 56% | 66% | 10% |
-| USDT\|eth | 5M | $5M | 5M | $5M | 52% | 62% | 10% |
-| WBTC | 92 | $2M | 46 | $1M | 42% | 52% | 10% |
-| BNB | 16,666 | $5M | 16,666 | $5M | 49% | 59% | 10% |
+| Asset | Supply Cap (Tokens) | Supply Cap (USD) | Borrow Cap (Tokens) | Borrow Cap (USD) | LTV | LT | LB | Last modified |
+| -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| CKB | 4,000,000 | $10M | 4,000,000 | $1M | 49% | 59% | 10% | Jan '23 |
+| ETH | 4166 | $5M | 2500 | $3M | 40% | 50% | 10% | Jan '23 |
+| USDC\|eth | 5M | $5M | 5M | $5M | 56% | 66% | 10% | Jan '23 |
+| USDT\|eth | 5M | $5M | 5M | $5M | 52% | 62% | 10% | Jan '23 |
+| WBTC | 92 | $2M | 46 | $1M | 42% | 52% | 10% | Feb 15, 2023 |
+| BNB | 16,666 | $5M | 16,666 | $5M | 49% | 59% | 10% | Jan '23 |
 
 **Variable Rate Parameters**
 
@@ -29,6 +29,4 @@
 | WBTC | 65% | 3% | 10% | 60%| 
 | BNB | 45% | 3% | 10% | 300%| 
 | USDC | 90% | 4% | 2% | 60%| 
-| USDT | 90% | 3.5% | 2% | 60%| 
-
-
+| USDT | 90% | 3.5% | 2% | 60%|
