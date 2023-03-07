@@ -20,8 +20,8 @@ Key : N/A
 | Hadouken Boosted USD | Boosted USD | HDK-Boosted-USD | HDK-LNR-USDC / HDK-LNR-USDT | 0.01% | Gnosis Multi-sig | TRUE | NA | 0 | 300 | FALSE | N/A |
 | Hadouken Boosted USD / BUSD Stable Pool | Boosted USD // BUSD | HDK-Boosted-USD-BUSD | HDK-b-2pool / BUSD\|ETH | 0.01% | Gnosis Multi-sig | TRUE | HDK-b-2pool | 0 | 300 | FALSE | N/A |
 | Celer USD Stable Pool | Boosted USD // ceUSDC // ceUSDT | HDK-Boosted-USD-ceUSDC-ceUSDT | HDK-b-2pool / ceUSDC / ceUSDT | 0.10% | Gnosis Multi-sig | TRUE | HDK-b-2pool | 0 | 50 | FALSE | N/A |
-| Celer ETH Stable Pool | Boosted ETH // ceETH | HDK-BOOSTED-ETH-ceETH | 0.10% | Gnosis Multi-sig | TRUE | NA | 0 | 50 | FALSE | N/A |
-| Celer BTC Stable Pool | Boosted WBTC // ceWBTC | HDK-BOOSTED-WBTC-ceWBTC | 0.10% | Gnosis Multi-sig | TRUE | NA | 0 | 50 | FALSE | N/A |
+| Celer ETH Stable Pool | Boosted ETH // ceETH | HDK-BOOSTED-ETH-ceETH | HDK-LNR-ETH // ceETH | 0.10% | Gnosis Multi-sig | TRUE | NA | 0 | 50 | FALSE | N/A |
+| Celer BTC Stable Pool | Boosted WBTC // ceWBTC | HDK-BOOSTED-WBTC-ceWBTC | HDK-LNR-WBTC // ceWBTC | 0.10% | Gnosis Multi-sig | TRUE | NA | 0 | 50 | FALSE | N/A |
 
 **Linear Pools**
 
