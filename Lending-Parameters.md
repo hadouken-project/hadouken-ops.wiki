@@ -1,7 +1,7 @@
 **Liquidation Parameters / [Change Log](https://github.com/tvl-labs/hadouken-ops/wiki/Parameter-Change-Log)**
 
 | Asset | Collateral | Supply Cap (Tokens) | Supply Cap (USD) approx | Borrow Cap (Tokens) | Borrow Cap (USD) | LTV | LT | LB | RF | Last modified |
-| -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | CKB | Y |4,000,000 | $10M | 4,000,000 | $1M | 49% | 59% | 10% | 10% | Jan '23 |
 | ETH | Y |4166 | $5M | 2500 | $3M | 40% | 50% | 10% | 10% | Jan '23 |
 | USDC\|eth | Y | 5M | $5M | 5M | $5M | 56% | 66% | 10% | 10% | Jan '23 |
