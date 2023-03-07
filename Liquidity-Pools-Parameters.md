@@ -15,27 +15,23 @@ Key : N/A
 
 **Composable Pools**
 
-| pool name | bpt token symbol | tokens | swap fee percentage | admin | Visible on UI | rate provider | price rate cache duration | amplification coefficient | exempt from yield protocol fee flags | Last updated |
-| -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Hadouken Boosted USD | HDK-Boosted-USD | HDK-LNR-USDC / HDK-LNR-USDT | 0.01% |   | TRUE | NA | 0 | 300 | FALSE | ? |
-| Hadouken Boosted USD / BUSD\|BSC Stable Pool | HDK-Boosted-USD-BUSD-BSC | HDK-b-2pool / BUSD\|BSC | 0.01% |   | TRUE | HDK-b-2pool | 0 | 300 | FALSE | ? |
-| Hadouken Boosted USD / BUSD Stable Pool | HDK-Boosted-USD-BUSD | HDK-b-2pool / BUSD\|ETH | 0.01% |   | TRUE | HDK-b-2pool | 0 | 300 | FALSE | ? |
-| Hadouken Boosted USD / USDC\|BSC Stable Pool | HDK-Boosted-USD-USDC-BSC | HDK-b-2pool / USDC\|BSC | 0.01% |   | TRUE | HDK-b-2pool | 0 | 300 | FALSE | ? |
-| Hadouken Boosted USD / USDT\|BSC Stable Pool | HDK-Boosted-USD-USDT-BSC | HDK-b-2pool / USDT\|BSC | 0.01% |   | TRUE | HDK-b-2pool | 0 | 300 | FALSE | ? |
-| Hadouken Boosted USD / Celer USDC Stable Pool | HDK-Boosted-USD-CUSDC | HDK-b-2pool / cUSDC | 0.01% |   | TRUE | HDK-b-2pool | 0 | 300 | FALSE | ? |
-| Hadouken Boosted USD / Celer USDT Stable Pool | HDK-Boosted-USD-CUSDT | HDK-b-2pool / cUSDT | 0.01% |   | TRUE | HDK-b-2pool | 0 | 300 | FALSE | ? |
-| Hadouken Boosted USD / Celer BUSD Stable Pool | HDK-Boosted-USD-CBUSD | HDK-b-2pool / cBUSD | 0.01% |   | TRUE | HDK-b-2pool | 0 | 300 | FALSE | ? |
-| cETH/ETH Composable Pool | CETH-ETH | cETH/ETH | 0.01% |   | TRUE | NA | 0 | 300 | FALSE | ? |
-| cBTC/WBTC Composable Pool | CBTC-WBTC | cBTC/WBTC | 0.01% |   | TRUE | NA | 0 | 300 | FALSE | ? |
+| pool name | token display names | bpt token symbol | tokens | swap fee percentage | admin | Visible on UI | rate provider | price rate cache duration | amplification coefficient | exempt from yield protocol fee flags | Last updated |
+| -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Hadouken Boosted USD | Boosted USD | HDK-Boosted-USD | HDK-LNR-USDC / HDK-LNR-USDT | 0.01% | Gnosis Multi-sig | TRUE | NA | 0 | 300 | FALSE | N/A |
+| Hadouken Boosted USD / BUSD Stable Pool | Boosted USD // BUSD | HDK-Boosted-USD-BUSD | HDK-b-2pool / BUSD\|ETH | 0.01% | Gnosis Multi-sig | TRUE | HDK-b-2pool | 0 | 300 | FALSE | N/A |
+| Celer USD Stable Pool | Boosted USD // ceUSDC // ceUSDT | HDK-Boosted-USD-ceUSDC-ceUSDT | HDK-b-2pool / ceUSDC / ceUSDT | 0.10% | Gnosis Multi-sig | TRUE | HDK-b-2pool | 0 | 50 | FALSE | N/A |
+| Celer ETH Stable Pool | Boosted ETH // ceETH | HDK-BOOSTED-ETH-ceETH | 0.10% | Gnosis Multi-sig | TRUE | NA | 0 | 50 | FALSE | N/A |
+| Celer BTC Stable Pool | Boosted WBTC // ceWBTC | HDK-BOOSTED-WBTC-ceWBTC | 0.10% | Gnosis Multi-sig | TRUE | NA | 0 | 50 | FALSE | N/A |
 
 **Linear Pools**
 
 | pool name | bpt token symbol | main token | wrapped token | tokens | swap fee percentage | admin | Visible on UI | upper target | lower target | Last updated |
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Linear USDC | HDK-LNR-USDC | USDC | hUSDC | hUSDC / USDC | 0 |   | FALSE | 70 | 60 | ? |
-| Linear USDT | HDK-LNR-USDT | USDT | hUSDT | hUSDT / USDT | 0 |   | FALSE | 70 | 60 | ? |
-| Linear CKB | HDK-LNR-CKB | CKB | hCKB | hCKB / CKB | 0 |   | FALSE | 70 | 60 | ? |
-| Linear ETH | HDK-LNR-ETH | ETH | hETH | hETH / ETH | 0 |   | FALSE | 70 | 60 | ? |
+| Linear USDC | HDK-LNR-USDC | USDC | hUSDC | hUSDC / USDC | 0 | Gnosis Multi-sig | FALSE | 200000 | 100000 | N/A |
+| Linear USDT | HDK-LNR-USDT | USDT | hUSDT | hUSDT / USDT | 0 | Gnosis Multi-sig | FALSE | 200000 | 100000 | N/A |
+| Linear CKB | HDK-LNR-CKB | CKB | hCKB | hCKB / CKB | 0 | Gnosis Multi-sig | FALSE | 66666666 | 0 | N/A |
+| Linear ETH | HDK-LNR-ETH | ETH | hETH | hETH / ETH | 0 | Gnosis Multi-sig | FALSE | 125 | 0 | N/A |
+| Linear WBTC | HDK-LNR-WBTC | WBTC | hWBTC | hWBTC / WBTC | 0 | Gnosis Multi-sig | FALSE | 9 | 0 | N/A |
 
 ### Lending Pool Admin
 
