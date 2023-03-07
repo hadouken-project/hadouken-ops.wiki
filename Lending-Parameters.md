@@ -10,14 +10,14 @@
 | BNB | Y |  18 | 16,666 | $5M | 16,666 | $5M | true | true | false | false | 0 | 49% | 59% | 10% | 10% | Jan '23 |
 
 **Key**
-Coll = Collateral status (Y/N)
-SC = Supply cap (tokens)
-SC$ = Supply cap (USD) approximate
-BC = Borrow cap (tokens)
-BC$ = Borrow cap (USD) approximate
-LTV = loan-to-value
-LT = liquidation threshold
-LB = liquidation bonus
+Coll = Collateral status (Y/N) ;
+SC = Supply cap (tokens) ;
+SC$ = Supply cap (USD) approximate ;
+BC = Borrow cap (tokens) ;
+BC$ = Borrow cap (USD) approximate ;
+LTV = loan-to-value ;
+LT = liquidation threshold ;
+LB = liquidation bonus ;
 RF = reservedFactory
 
 **Variable Rate Parameters**
