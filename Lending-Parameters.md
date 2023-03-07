@@ -1,6 +1,6 @@
 **Liquidation Parameters / [Change Log](https://github.com/tvl-labs/hadouken-ops/wiki/Parameter-Change-Log)**
 
-| Asset | Collateral | Decimals | Supply Cap (Tokens) | Supply Cap (USD) approx | Borrow Cap (Tokens) | Borrow Cap (USD) | Borrowing Enable | isActive | isFrozen | stableRateBorrowEnable | reserved | LTV | LT | LB | RF | Last modified |
+| Asset | Coll | Decimals | SC | SC$ | BC | BC$ | borrowingEnable | isActive | isFrozen | stableRateBorrowEnable | reserved | LTV | LT | LB | RF | Last modified |
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 | CKB | Y | 18 | 4,000,000 | $10M | 4,000,000 | $1M | true | true | false | false | 0 | 49% | 59% | 10% | 10% | Jan '23 |
 | ETH | Y | 18 |  4166 | $5M | 2500 | $3M | true | true | false | false | 0 | 40% | 50% | 10% | 10% | Jan '23 |
@@ -8,6 +8,17 @@
 | USDT\|eth | Y |  6 | 5M | $5M | 5M | $5M | true | true | false | false | 0 | 52% | 62% | 10% | 10% | Jan '23 |
 | WBTC | Y |  8 | 92 | $2M | 46 | $1M | true | true | false | false | 0 | 42% | 52% | 10% | 10% | Feb 15, 2023 |
 | BNB | Y |  18 | 16,666 | $5M | 16,666 | $5M | true | true | false | false | 0 | 49% | 59% | 10% | 10% | Jan '23 |
+
+**Key**
+Coll = Collateral status (Y/N)
+SC = Supply cap (tokens)
+SC$ = Supply cap (USD) approximate
+BC = Borrow cap (tokens)
+BC$ = Borrow cap (USD) approximate
+LTV = loan-to-value
+LT = liquidation threshold
+LB = liquidation bonus
+RF = reservedFactory
 
 **Variable Rate Parameters**
 
