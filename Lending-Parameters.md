@@ -9,7 +9,7 @@
 | WBTC | Y |  8 | 92 | $2M | 46 | $1M | true | true | false | false | 0 | 42% | 52% | 10% | 10% | Feb 15, 2023 |
 | BNB | Y |  18 | 16,666 | $5M | 16,666 | $5M | true | true | false | false | 0 | 49% | 59% | 10% | 10% | Jan '23 |
 
-**Key**
+**Key** :
 Coll = Collateral status (Y/N) ;
 SC = Supply cap (tokens) ;
 SC$ = Supply cap (USD) approximate ;
