@@ -1,4 +1,4 @@
-**Visible on frontend **
+**Visible on frontend**
 
 | Pool Name | Address |
 | -- | -- |
