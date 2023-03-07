@@ -1,17 +1,17 @@
 **Weighted Pools**
 
-| pool name | bpt token symbol | tokens | weights | swap fee percentage | admin | Visible on UI | Last updated |
-| -- | -- | -- | -- | -- | -- | -- | -- |
-CKB/WBTC/ETH Weighted Pool | HDK-CKB-WBTC-ETH | WBTC/ETH/CKB | 33/33/34 | 0.30% |   | TRUE | ? |
-CKB/ETH/USDC Weighted Pool | HDK-CKB-ETH-USDC | CKB/ETH/USDC | 33/33/34 | 0.30% |   | TRUE | ? |
-ETH/USDC Weighted Pool | HDK-ETH-USDC | ETH/USDC | 50/50 | 0.30% |   | TRUE |   ? |
-BNB/USDC Weighted Pool | HDK-BNB-USDC | BNB/USDC | 50/50 | 0.30% |   | TRUE | ? |
-WBTC/USDC Weighted Pool | HDK-WBTC-USDC | WBTC/USDC | 50/50 | 0.30% |   | TRUE |  ? |
-CKB/USDC Weighted Pool | HDK-CKB-USDC | CKB/USDC | 50/50 | 0.30% |   | TRUE |  ? |
-CKB/ETH Weighted Pool | HDK-CKB-ETH | CKB/ETH | 50/50 | 0.30% |   | TRUE | ? |
-CKB/WBTC Weighted Pool | HDK-CKB-WBTC | CKB/WBTC | 50/50 | 0.30% |   | TRUE |   ? |
-Boosted TriCrypto Weighted Pool | Boosted-CKB-ETH-USD | HDK-LNR-CKB / HDK-LNR-ETH / HDK-Boosted-USD | 33/33/34 | 0.30% |   | TRUE | ? |
+| pool name | token display names | bpt token symbol | tokens | weights | swap fee percentage | admin | Visible on UI | Last updated |
+| -- | -- | -- | -- | -- | -- | -- | -- | -- |
+CKB/WBTC/ETH Weighted Pool | CKB // WBTC // ETH | HDK-CKB-WBTC-ETH | WBTC/ETH/CKB | 33/33/34 | 0.30% | Gnosis Multi-sig | TRUE | N/A |
+CKB/ETH/USDC Weighted Pool | CKB // ETH // USDC | HDK-CKB-ETH-USDC | CKB/ETH/USDC | 33/33/34 | 0.30% | Gnosis Multi-sig | TRUE | N/A |
+ETH/USDC Weighted Pool | ETH // USDC | HDK-ETH-USDC | ETH/USDC | 50/50 | 0.30% | Gnosis Multi-sig | TRUE |  N/A |
+WBTC/USDC Weighted Pool | WBTC // USDC | HDK-WBTC-USDC | WBTC/USDC | 50/50 | 0.30% | Gnosis Multi-sig | TRUE |  N/A |
+CKB/USDC Weighted Pool | CKB // USDC | HDK-CKB-USDC | CKB/USDC | 50/50 | 0.30% | Gnosis Multi-sig | TRUE |  N/A |
+CKB/ETH Weighted Pool | CKB // ETH | HDK-CKB-ETH | CKB/ETH | 50/50 | 0.30% | Gnosis Multi-sig | TRUE | N/A |
+CKB/WBTC Weighted Pool | CKB // WBTC | HDK-CKB-WBTC | CKB/WBTC | 50/50 | 0.30% | Gnosis Multi-sig | TRUE |  N/A |
+Boosted TriCrypto Weighted Pool | Boosted USD // Boosted ETH // Boosted CKB | Boosted-CKB-ETH-USD | HDK-LNR-CKB / HDK-LNR-ETH / HDK-Boosted-USD | 33/33/34 | 0.30% | Gnosis Multi-sig | TRUE | N/A |
 
+Key : N/A
 
 **Composable Pools**
 
