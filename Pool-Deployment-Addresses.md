@@ -1,4 +1,4 @@
-Visible on frontend 
+**Visible on frontend **
 
 | Pool Name | Address |
 | -- | -- |
@@ -17,8 +17,10 @@ Visible on frontend
 | HDK-Boosted-USD-ceUSDC-ceUSDT | 0xd4ceadae793ff0cab490c078c948d7bb8ffb0951 |
 | HDK-Boosted-BTC-ceBTC | 0x6291c16e5553dc70b54974fe19ae0cbfe0cd0fd6 |
 
-Blacklisted from frontend
+**Blacklisted from frontend**
 
+| Pool Name | Address |
+| -- | -- |
 | HDK-BNB-USDC | 0x030f1d783141Ba68338356cacC8c98B9D5b56edF | 
 | HDK-Boosted-USD-USDC-BSC | 0x8cd3dbc0ee2c5c63cb9f10bbb042334f203e97d2 | 
 | HDK-Boosted-USD-USDT-BSC | 0x0dbfb1d03b4c8d1283913ebd0fe453ea7133fb51 | 
