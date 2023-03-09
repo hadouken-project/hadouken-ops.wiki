@@ -14,3 +14,5 @@
 | hadoukenCollector | 0x8eE2424307f87Fe8e8A549f170F39Ad6955C9804 |
 | Registry | 0x10797360711178183455cCa40533FfB62a17C60f |
 | addressProvider | 0x7Cf4311f11b3cA5EFd53A85df03A442Da9A9A57d |
+
+Source : https://github.com/hadouken-project/lending-contracts/blob/master/src/deployedContracts/deployedContracts.prod.json
