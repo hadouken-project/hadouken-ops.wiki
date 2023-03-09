@@ -7,12 +7,4 @@
 | BTC | 0x82455018F2c32943b3f12F4e59D0DA2FAf2257Ef | 0x294f250a63C10Df254233B382dB495321E23e161 | 0x3D8fd5b6f9784C3aAbD49A44ffe4384fF29eAA19 |
 | BNB | 0xBAdb9b25150Ee75bb794198658A4D0448e43E528 | 0xBc63b48c6aA8EC2E7fB899Bcd5Cca3fD8c4b7662 | 0x13454Ec392A13176494E2859D888756657E93261 |
 
-**Other Addresses :**
-| Name | Address |
-| -- | -- |
-| Treasury | 0x3C98274AFf14eE0DEb7D230da173b1Bcfc14Fd48 |
-| hadoukenCollector | 0x8eE2424307f87Fe8e8A549f170F39Ad6955C9804 |
-| Registry | 0x10797360711178183455cCa40533FfB62a17C60f |
-| addressProvider | 0x7Cf4311f11b3cA5EFd53A85df03A442Da9A9A57d |
-
 Source : https://github.com/hadouken-project/lending-contracts/blob/master/src/deployedContracts/deployedContracts.prod.json
