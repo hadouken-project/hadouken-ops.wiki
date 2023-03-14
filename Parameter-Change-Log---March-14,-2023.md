@@ -5,4 +5,4 @@
 | Celer BTC pool trading fees | 0.01% | 0.10% | March 14, 2023 | Roger |
 | BNB supply cap | 16,666 | 1 | March 14, 2023 | Roger |
 | BNB deposit cap | 16,666 | 1 | March 14, 2023 | Roger |
-| BNB reserve | true | false | March 14, 2023 | Roger |
+| BNB borrowing enabled | true | false | March 14, 2023 | Roger |
