@@ -1,4 +1,5 @@
-**Weighted Pools**
+**Weighted Pools / [Change Log](https://github.com/tvl-labs/hadouken-ops/wiki/Parameter-Change-Log)**
+
 
 | pool name | token display names | bpt token symbol | tokens | weights | swap fee percentage | admin | Visible on UI | Last updated |
 | -- | -- | -- | -- | -- | -- | -- | -- | -- |
