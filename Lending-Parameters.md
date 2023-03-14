@@ -7,7 +7,7 @@
 | USDC\|eth | Y | 6 |  5M | $5M | 5M | $5M | true | true | false | false | 0 | 56% | 66% | 10% | 10% | Jan '23 |
 | USDT\|eth | Y |  6 | 5M | $5M | 5M | $5M | true | true | false | false | 0 | 52% | 62% | 10% | 10% | Jan '23 |
 | WBTC | Y |  8 | 92 | $2M | 46 | $1M | true | true | false | false | 0 | 42% | 52% | 10% | 10% | Feb 15, 2023 |
-| BNB | Y |  18 | 1 | 0 | 1 | 0 | false | false | false | false | 0 | 49% | 59% | 10% | 10% | Jan '23 |
+| BNB | Y |  18 | 1 | 0 | 1 | 0 | false | false | false | false | 0 | 49% | 59% | 10% | 10% | March 14, 2023 |
 
 **Key** :
 Coll = Collateral status (Y/N) ;
