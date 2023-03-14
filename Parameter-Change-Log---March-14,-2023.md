@@ -6,3 +6,5 @@
 | BNB borrow cap | 16,666 | 1 | March 14, 2023 | Roger |
 | BNB deposit cap | 16,666 | 1 | March 14, 2023 | Roger |
 | BNB borrowing enabled | true | false | March 14, 2023 | Roger |
+
+![image](https://user-images.githubusercontent.com/113197006/225015055-13fb71ea-6efe-40eb-93b8-0f8c62deabe2.png)
