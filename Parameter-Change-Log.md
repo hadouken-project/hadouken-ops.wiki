@@ -6,3 +6,4 @@
 | Trading fees for Celer USD pool (0.01% -> 0.10%) | March 10, 2023 | Roger, Chris, Daniel | [Change Log](https://github.com/tvl-labs/hadouken-ops/wiki/Parameter-Change-Log---March-14,-2023) |
 | Trading fees for Celer ETH and Celer BTC pools (0.01% -> 0.10%) | March 14, 2023 | Roger, Chris, Daniel | [Change Log](https://github.com/tvl-labs/hadouken-ops/wiki/Parameter-Change-Log---March-14,-2023) |
 | Supply and borrow cap for BNB, deactivate BNB reserve | March 14, 2023 | Roger, Chris, Daniel | [Change Log](https://github.com/tvl-labs/hadouken-ops/wiki/Parameter-Change-Log---March-14,-2023) |
+| Amplification coefficient for all Celer and Multichain pools | March 23, 2023 | Roger, Chris, Daniel/Sam | [Change Log](https://github.com/tvl-labs/hadouken-ops/wiki/Parameter-Change-Log---Mar-23,-2023) |
