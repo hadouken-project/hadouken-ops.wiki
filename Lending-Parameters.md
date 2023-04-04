@@ -2,7 +2,7 @@
 
 | Asset | Coll | Decimals | SC | SC$ | BC | BC$ | borrowingEnable | isActive | isFrozen | stableRateBorrowEnable | reserved | LTV | LT | LB | RF | Last modified |
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| CKB | Y | 18 | 2,000,000,000 | $10M | 400,000,000 | $2M | true | true | false | false | 0 | 49% | 59% | 10% | 10% | Apr 4, 2023 |
+| CKB | Y | 18 | 2,000,000,000 | $10M | 400,000,000 | $2M | true | true | false | false | 0 | 49% | 59% | 10% | 10% | [April 4, 2023](https://github.com/tvl-labs/hadouken-ops/wiki/Parameter-Change-Log---Apr-4,-2023) |
 | ETH | Y | 18 |  4166 | $5M | 2500 | $3M | true | true | false | false | 0 | 40% | 50% | 10% | 10% | Jan '23 |
 | USDC\|eth | Y | 6 |  5M | $5M | 5M | $5M | true | true | false | false | 0 | 56% | 66% | 10% | 10% | Jan '23 |
 | USDT\|eth | Y |  6 | 5M | $5M | 5M | $5M | true | true | false | false | 0 | 52% | 62% | 10% | 10% | Jan '23 |
