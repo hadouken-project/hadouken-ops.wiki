@@ -8,3 +8,4 @@
 | Supply and borrow cap for BNB, deactivate BNB reserve | March 14, 2023 | Roger, Chris, Daniel | [Change Log](https://github.com/tvl-labs/hadouken-ops/wiki/Parameter-Change-Log---March-14,-2023) |
 | Borrow cap for WBTC | March 20, 2023 | Roger, Chris, Daniel | [Change Log](https://github.com/tvl-labs/hadouken-ops/wiki/Parameter-Change-Log---Mar-20,-2023) |
 | Amplification coefficient for all Celer and Multichain pools | March 23, 2023 | Roger, Chris, Daniel/Sam | [Change Log](https://github.com/tvl-labs/hadouken-ops/wiki/Parameter-Change-Log---Mar-23,-2023) |
+| Supply cap for CKB | April 4, 2023 | Roger, Daniel, Sam | [Change Log](https://github.com/tvl-labs/hadouken-ops/wiki/Parameter-Change-Log---Apr-4,-2023) |
