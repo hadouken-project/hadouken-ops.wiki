@@ -28,8 +28,8 @@ Key : N/A
 
 | pool name | bpt token symbol | main token | wrapped token | tokens | swap fee percentage | admin | Visible on UI | upper target | lower target | Last updated |
 | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Linear USDC | HDK-LNR-USDC | USDC | hUSDC | hUSDC / USDC | 0 | Gnosis Multi-sig | FALSE | 200000 | 100000 | N/A |
-| Linear USDT | HDK-LNR-USDT | USDT | hUSDT | hUSDT / USDT | 0 | Gnosis Multi-sig | FALSE | 200000 | 100000 | N/A |
+| Linear USDC | HDK-LNR-USDC | USDC | hUSDC | hUSDC / USDC | 0 | Gnosis Multi-sig | FALSE | 150k | 50k | N/A |
+| Linear USDT | HDK-LNR-USDT | USDT | hUSDT | hUSDT / USDT | 0 | Gnosis Multi-sig | FALSE | 150k | 50k | N/A |
 | Linear CKB | HDK-LNR-CKB | CKB | hCKB | hCKB / CKB | 0 | Gnosis Multi-sig | FALSE | 66666666 | 0 | N/A |
 | Linear ETH | HDK-LNR-ETH | ETH | hETH | hETH / ETH | 0 | Gnosis Multi-sig | FALSE | 125 | 0 | N/A |
 | Linear WBTC | HDK-LNR-WBTC | WBTC | hWBTC | hWBTC / WBTC | 0 | Gnosis Multi-sig | FALSE | 9 | 0 | N/A |
